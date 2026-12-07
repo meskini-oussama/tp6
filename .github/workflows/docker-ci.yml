@@ -23,7 +23,7 @@ jobs:
       push: ${{ github.event_name != 'pull_request' }}
       set-meta-labels: true
       set-meta-annotations: true
-      meta-images: ${{ vars.DOCKERHUB_USERNAME }}/ali-portfolio
+      meta-images: ${{ vars.DOCKERHUB_USERNAME }}/oussama-portfolio
 
     secrets:
       registry-auths: |
